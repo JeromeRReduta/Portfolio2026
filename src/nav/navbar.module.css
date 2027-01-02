@@ -1,6 +1,11 @@
 /** Layout */
 
 .navbar {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    grid-template-rows: 100px;
+
     @media (width < 1200px) {
         flex: 20 0 20vw;
     }
