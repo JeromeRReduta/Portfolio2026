@@ -1,6 +1,6 @@
-import "./App.css";
 import About from "./about/About";
-import configs from "./configs/configs";
+import css from "./app.module.css";
+import "./base.css";
 import NavBar from "./nav/NavBar";
 import Projects from "./projects/Projects";
 
@@ -14,13 +14,14 @@ function App() {
      *  <Projects />
      * )
      */
-    console.log("configs in main", configs);
     return (
-        <>
+        <section className={css.app}>
             <NavBar />
-            <About />
-            <Projects />
-        </>
+            <section className={css.content}>
+                <About />
+                <Projects />
+            </section>
+        </section>
     );
 }
 

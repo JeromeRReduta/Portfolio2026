@@ -138,6 +138,10 @@ html {
     box-sizing: inherit;
 }
 
+#root > * {
+    padding: 1.5rem;
+}
+
 :root {
     --base-light: #cad2c5;
     --support-light: #84a98c;
@@ -147,6 +151,7 @@ html {
     --support-dark: #a68a64;
     --accent-dark: #333d29;
     --text-dark: #c2c5aa;
+    --base-padding: 1.5rem;
 }
 
 main.light {

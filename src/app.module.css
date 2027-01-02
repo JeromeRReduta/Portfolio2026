@@ -1,0 +1,15 @@
+/** Layout */
+.app {
+    display: flex;
+
+    @media (width < 1200px) {
+        flex-direction: column;
+    }
+
+    @media (width > 1200px) {
+    }
+}
+
+/** Module */
+
+/** Themes */
