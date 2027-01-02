@@ -1,0 +1,17 @@
+/** Layout */
+
+.navbar {
+    @media (width < 1200px) {
+        flex: 20 0 20vw;
+    }
+
+    @media (width >= 1200px) {
+    }
+}
+
+/** Module */
+
+/** Themes */
+
+.dark {
+}

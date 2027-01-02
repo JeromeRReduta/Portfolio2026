@@ -138,8 +138,12 @@ html {
     box-sizing: inherit;
 }
 
+#root {
+    width: 100vw;
+}
+
 #root > * {
-    padding: 1.5rem;
+    border: 1.5rem;
 }
 
 :root {
@@ -154,12 +158,16 @@ html {
     --base-padding: 1.5rem;
 }
 
-main.light {
+.content.light {
     background-color: var(--base-light);
 }
 
-main.dark {
+.content.dark {
     background-color: var(--base-dark);
+}
+
+.content > * {
+    padding: var(--base-padding);
 }
 
 p.light,

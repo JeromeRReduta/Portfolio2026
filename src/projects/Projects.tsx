@@ -1,5 +1,5 @@
 import type { JSX } from "react/jsx-runtime";
 
 export default function Projects(): JSX.Element {
-    return <div>This is projects!</div>;
+    return <div className={"dark"}>This is projects!</div>;
 }
