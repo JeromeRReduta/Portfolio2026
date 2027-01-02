@@ -2,6 +2,7 @@ import type { JSX } from "react/jsx-runtime";
 import logger from "../logging/logger";
 import css from "./navbar.module.css";
 
+// TODO: get assets
 export default function NavBar(): JSX.Element {
     return (
         <nav className={`${css.navbar} dark`}>
